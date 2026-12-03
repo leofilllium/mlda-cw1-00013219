@@ -1,0 +1,83 @@
+{
+  "raw_shapes": {
+    "spots": [
+      2928,
+      21
+    ],
+    "countries": [
+      64,
+      8
+    ],
+    "monthly_climate": [
+      24576,
+      7
+    ],
+    "species_by_spot": [
+      63163,
+      11
+    ],
+    "airports": [
+      4563,
+      7
+    ],
+    "airport_routes": [
+      34876,
+      4
+    ]
+  },
+  "errors_detected": {
+    "invalid_coordinates": 0,
+    "colocated_coordinate_pairs": 5,
+    "colocated_same_activity_rows": 6,
+    "repeated_slug_strings_across_countries": 38,
+    "duplicate_country_slug_pairs": 0,
+    "noaa_no_stress_with_residual_dhw_gt_0": 62,
+    "noaa_watch_with_dhw_ge_4": 12,
+    "noaa_no_stress_missing_dhw": 88,
+    "species_pre_1800_whaling_logbook_rows": 118,
+    "species_pre_1950_archival_rows": 4552,
+    "species_future_year_rows": 2,
+    "species_inverted_year_rows": 0,
+    "species_missing_family_rows": 1974,
+    "species_missing_year_rows": 8347,
+    "climate_wind_order_or_negative_errors": 0,
+    "climate_negative_precip_errors": 0,
+    "ultra_sparse_columns_missing_pct": {
+      "visibility_m_avg": 94.09,
+      "min_depth_m": 92.11,
+      "max_depth_m": 90.81,
+      "water_temp_c_min": 85.62,
+      "water_temp_c_max": 85.62,
+      "current_strength": 84.26,
+      "mpa_name": 79.58
+    },
+    "rare_activity_rows_consolidated": 8,
+    "rare_expert_difficulty_rows_consolidated": 4,
+    "reef_cohort_colocated_duplicates_removed": 0
+  },
+  "join_coverage": {
+    "countries_matched_spots": 2928,
+    "monthly_climate_matched_spots": 1726,
+    "species_matched_spots": 1235,
+    "airports_with_active_routes": 2795,
+    "major_aviation_hubs_ge20_out_routes": 434,
+    "aviation_spatial_join_spots": 2928
+  },
+  "cleaning_actions": [
+    "Audited 74 NOAA CRW status-vs-DHW residual discordances and 88 missing DHW records; excluded bleaching_dhw from model predictors to eliminate co-measurement target leakage while constructing a reconciled sensitivity target.",
+    "Filtered 2 impossible future-year observations (years 2107 and 2930) and 4552 pre-1950 archival artifacts (including year 1 and 118 pre-1800 Linnaean-taxonomy / whaling-logbook records) when computing contemporary marine monitoring spans.",
+    "Dropped 7 ultra-sparse / leaky columns (>75% missingness): visibility_m_avg, min_depth_m, max_depth_m, water_temp_c_min, water_temp_c_max, current_strength, mpa_name",
+    "Consolidated 8 ultra-rare activity labels (freedive/snorkel -> other_subsurface), 4 expert difficulty rows into advanced_expert, and explicitly encoded missing difficulty as 'unknown'."
+  ],
+  "reef_cohort_summary": {
+    "n_rows": 1373,
+    "n_countries": 40,
+    "positive_count": 697,
+    "negative_count": 676,
+    "positive_rate": 0.5076,
+    "reconciled_positive_rate": 0.5433,
+    "climate_coverage_pct": 78.37,
+    "species_coverage_pct": 43.26,
+    "unmonitored_tropical_candidates": 529
+  }
+}
