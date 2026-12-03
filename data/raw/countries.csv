@@ -1,0 +1,65 @@
+id,slug,country_code,iso3,name_en,flag_emoji,lon,lat
+56,uae,AE,ARE,United Arab Emirates,🇦🇪,53.848,23.424
+32,argentina,AR,ARG,Argentina,🇦🇷,-63.617,-38.416
+12,australia,AU,AUS,Australia,🇦🇺,134,-25
+59,aruba,AW,ABW,Aruba,🇦🇼,-69.968,12.521
+60,barbados,BB,BRB,Barbados,🇧🇧,-59.543,13.193
+83,bonaire,BQ,BES,Bonaire,🇧🇶,-68.2625,12.1784
+21,brazil,BR,BRA,Brazil,🇧🇷,-51.925,-14.235
+58,bahamas,BS,BHS,Bahamas,🇧🇸,-76.638,24.428
+26,belize,BZ,BLZ,Belize,🇧🇿,-88.49,17.19
+31,chile,CL,CHL,Chile,🇨🇱,-71.543,-35.675
+28,colombia,CO,COL,Colombia,🇨🇴,-74.297,4.57
+23,costa-rica,CR,CRI,Costa Rica,🇨🇷,-83.754,9.748
+25,cuba,CU,CUB,Cuba,🇨🇺,-77.781,21.522
+1,cape-verde,CV,CPV,Cape Verde,🇨🇻,-23.6052,15.1208
+84,curacao,CW,CUW,Curaçao,🇨🇼,-68.99,12.1696
+41,cyprus,CY,CYP,Cyprus,🇨🇾,33.43,35.126
+24,dominican-republic,DO,DOM,Dominican Republic,🇩🇴,-70.162,18.736
+29,ecuador,EC,ECU,Ecuador,🇪🇨,-78.183,-1.831
+2,egypt,EG,EGY,Egypt,🇪🇬,34,26.5
+16,spain,ES,ESP,Spain,🇪🇸,-3.749,40.464
+52,fiji,FJ,FJI,Fiji,🇫🇯,178.066,-17.713
+20,france,FR,FRA,France,🇫🇷,2.213,46.227
+43,united-kingdom,GB,GBR,United Kingdom,🇬🇧,-3.436,55.378
+15,greece,GR,GRC,Greece,🇬🇷,21.824,39.074
+79,honduras,HN,HND,Honduras,🇭🇳,-86.2419,15.2
+19,croatia,HR,HRV,Croatia,🇭🇷,15.2,45.1
+4,indonesia,ID,IDN,Indonesia,🇮🇩,119,-2.5
+44,ireland,IE,IRL,Ireland,🇮🇪,-8.243,53.413
+54,israel,IL,ISR,Israel,🇮🇱,34.852,31.046
+46,iceland,IS,ISL,Iceland,🇮🇸,-19.02,64.963
+17,italy,IT,ITA,Italy,🇮🇹,12.567,41.872
+61,jamaica,JM,JAM,Jamaica,🇯🇲,-77.298,18.109
+55,jordan,JO,JOR,Jordan,🇯🇴,36.238,30.585
+50,japan,JP,JPN,Japan,🇯🇵,138.252,36.204
+35,kenya,KE,KEN,Kenya,🇰🇪,37.906,-0.024
+81,cayman-islands,KY,CYM,Cayman Islands,🇰🇾,-81.2546,19.3133
+47,sri-lanka,LK,LKA,Sri Lanka,🇱🇰,80.772,7.874
+33,morocco,MA,MAR,Morocco,🇲🇦,-7.092,31.792
+39,madagascar,MG,MDG,Madagascar,🇲🇬,46.87,-18.766
+40,malta,MT,MLT,Malta,🇲🇹,14.375,35.937
+38,mauritius,MU,MUS,Mauritius,🇲🇺,57.552,-20.349
+3,maldives,MV,MDV,Maldives,🇲🇻,73.5,3.2
+5,mexico,MX,MEX,Mexico,🇲🇽,-102.5,23.6
+48,malaysia,MY,MYS,Malaysia,🇲🇾,101.976,4.211
+36,mozambique,MZ,MOZ,Mozambique,🇲🇿,35.529,-18.665
+45,norway,NO,NOR,Norway,🇳🇴,8.469,60.472
+51,new-zealand,NZ,NZL,New Zealand,🇳🇿,174.886,-40.901
+57,oman,OM,OMN,Oman,🇴🇲,55.923,21.473
+27,panama,PA,PAN,Panama,🇵🇦,-80,8.538
+30,peru,PE,PER,Peru,🇵🇪,-75.015,-9.19
+53,french-polynesia,PF,PYF,French Polynesia,🇵🇫,-149.406,-17.679
+82,papua-new-guinea,PG,PNG,Papua New Guinea,🇵🇬,143.9555,-6.3149
+14,philippines,PH,PHL,Philippines,🇵🇭,121.774,12.88
+18,portugal,PT,PRT,Portugal,🇵🇹,-8.224,39.399
+77,palau,PW,PLW,Palau,🇵🇼,134.5825,7.515
+37,seychelles,SC,SYC,Seychelles,🇸🇨,55.492,-4.679
+78,sudan,SD,SDN,Sudan,🇸🇩,30.2176,12.8628
+13,thailand,TH,THA,Thailand,🇹🇭,100.992,15.87
+42,turkey,TR,TUR,Turkey,🇹🇷,35.243,38.964
+34,tanzania,TZ,TZA,Tanzania,🇹🇿,34.888,-6.369
+11,united-states,US,USA,United States,🇺🇸,-98.583,39.833
+49,vietnam,VN,VNM,Vietnam,🇻🇳,108.277,14.058
+80,vanuatu,VU,VUT,Vanuatu,🇻🇺,166.9592,-15.3767
+22,south-africa,ZA,ZAF,South Africa,🇿🇦,22.937,-30.559

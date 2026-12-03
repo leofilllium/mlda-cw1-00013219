@@ -1,0 +1,17 @@
+# Python / environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+
+# Coursework brief PDF, editable Word drafts & temporary archives
+ML Coursework 2026-2027_new_template.pdf
+MLDA.CW1.13219.zip
+report/*.docx
+*.tmp
