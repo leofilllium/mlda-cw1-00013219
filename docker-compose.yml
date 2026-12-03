@@ -1,0 +1,12 @@
+services:
+  coral-bleaching-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: coral-bleaching-ml-00013219
+    ports:
+      - "8501:8501"
+    environment:
+      - PYTHONPATH=/app
+      - STREAMLIT_SERVER_HEADLESS=true
+    restart: unless-stopped
